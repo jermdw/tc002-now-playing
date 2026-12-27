@@ -16,6 +16,6 @@
   },
   "dependencies": {
     "awtrix-ng-api": "^0.5.0",
-    "sharp": "^0.34.0"
+    "sharp": "^0.35.5"
   }
 }
